@@ -6,6 +6,8 @@ location: []
 epoch: ""
 evidence_type: "archaeological_evidence"
 confidence: 5
+group: 考古学・物証
+color: "#8B5A2B"
 ---
 # 1. 編年の構造的課題：寺澤編年 vs 菅原編年
 

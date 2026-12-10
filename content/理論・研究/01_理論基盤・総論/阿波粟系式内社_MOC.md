@@ -3,6 +3,8 @@ aliases: [阿波粟系式内社MOC, 全国阿波粟系式内社一覧, 阿波粟
 tags: [MOC, 阿波説, 式内社, 全国展開, 阿波忌部, 粟国]
 分類: MOC
 created: 2026-05-29
+group: MOC / ハブ
+color: "#E74C3C"
 ---
 
 # 阿波粟系式内社_MOC

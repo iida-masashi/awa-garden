@@ -6,6 +6,8 @@ deities: []
 clans: []
 evidence_type: tradition_based
 confidence: 1
+group: MOC / ハブ
+color: "#E74C3C"
 ---
 
 # 🗺 神代文字 MOC

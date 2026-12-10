@@ -8,13 +8,17 @@ deities: ["[[大国主]]"]
 clans: ["阿波忌部"]
 evidence_type: "archaeological_evidence"
 confidence: 5
+group: 考古学・物証
+color: "#8B5A2B"
 ---
 # 参照資料 (note_posts)
 
-- 2026-05-03-_見落とされた土器編年——阿波と畿内の併行関係（小型丸底鉢の変化）（訂正2026.5.5）
-- 2026-04-01-土器編年の罠—小型丸底鉢が問いかけること（更新2026.4.1）
-- 2026-03-25-庄内0期_vs_阿波VI様式―_本当に「ズレている」のか？_―
-- 2026-03-25-土器編年はなぜズレるのか？―時間が圧縮される4つの理由―
+| # | 内容 |
+|---|---|
+| 1 | 2026-05-03-_見落とされた土器編年——阿波と畿内の併行関係（小型丸底鉢の変化）（訂正2026.5.5） |
+| 2 | 2026-04-01-土器編年の罠—小型丸底鉢が問いかけること（更新2026.4.1） |
+| 3 | 2026-03-25-庄内0期_vs_阿波VI様式―_本当に「ズレている」のか？_― |
+| 4 | 2026-03-25-土器編年はなぜズレるのか？―時間が圧縮される4つの理由― |
 
 
 ### 関連する言及 (ブログ・note記事)
@@ -43,23 +47,26 @@ confidence: 5
 - 2021-03-28-【感想】NHK_ETV特集
 「誕生_ヤマト王権
 ～いま前方後円墳が語り出す～」
-- 2015-03-16-ハニヤマ様（波尓移麻比袮神社） （[出典](https://awa-otoko.hatenablog.com/entry/2015/03/16/212651)）
-- 2012-12-03-八人塚古墳見学会報告の追記というか、萩原２号墓について （[出典](https://goutara.blogspot.com/2012/12/blog-post_3.html)）
-- 2010-11-19-男はつらいよ（１） （[出典](https://goutara.blogspot.com/2010/11/blog-post_19.html)）
-- 2010-08-20-神の道　鉄の道 （[出典](https://goutara.blogspot.com/2010/08/blog-post_20.html)）
-- 2010-03-08-宇陀とは、阿讃山脈のこと？ （[出典](https://awanonoraneko.hatenadiary.com/entry/50086751)）
-- 2013-12-22-鳴門市大麻町　天河別神社（追記） （[出典](https://goutara.blogspot.com/2013/12/blog-post_22.html)）
-- 2024-10-24-徹底的隠蔽!ニギハヤヒはヤマト王権の初代統治者
-- 2016-07-02-野見宿禰から繋がる天神村の天満天神 （[出典](https://awa-otoko.hatenablog.com/entry/2016/07/02/002804)）
-- 2015-01-11-大日孁命（おおひるめ）の本当の姿は⁈ （[出典](https://awa-otoko.hatenablog.com/entry/2015/01/11/220506)）
-- 2012-12-09-八人塚古墳見学会報告の追記というか、若杉山遺跡について （[出典](https://goutara.blogspot.com/2012/12/blog-post_9.html)）
-- 2012-03-27-水主神社（東かがわ市）（１） （[出典](https://goutara.blogspot.com/2012/03/blog-post_27.html)）
-- 2009-09-14-式内社　水主神社　香川県東かがわ市 （[出典](https://awanonoraneko.hatenadiary.com/entry/49085310)）
-- 2024-10-17-温泉の古代史：三大古湯を文献で紐解く- 2025-08-14-「朱」の起源-１：丹生神社（伊勢国）
-- 2025-06-04-「縄文美」-２.長野土偶と土器
-- 2014-12-04-廣濱大明神（広濱神社、矢野古墳） （[出典](https://awa-otoko.hatenablog.com/entry/2014/12/04/221456)）
-- 2012-05-14-鳥の一族　９　賀茂（葵）祭 （[出典](https://awanonoraneko.hatenadiary.com/entry/52962970)）
-- 2011-08-25-そうだ、葉っぱを売ろう （[出典](https://goutara.blogspot.com/2011/08/blog-post_25.html)）
+
+| ノート | 備考 |
+|---|---|
+| 2015-03-16-ハニヤマ様（波尓移麻比袮神社） | （[出典](https://awa-otoko.hatenablog.com/entry/2015/03/16/212651)） |
+| 2012-12-03-八人塚古墳見学会報告の追記というか、萩原２号墓について | （[出典](https://goutara.blogspot.com/2012/12/blog-post_3.html)） |
+| 2010-11-19-男はつらいよ（１） | （[出典](https://goutara.blogspot.com/2010/11/blog-post_19.html)） |
+| 2010-08-20-神の道　鉄の道 | （[出典](https://goutara.blogspot.com/2010/08/blog-post_20.html)） |
+| 2010-03-08-宇陀とは、阿讃山脈のこと？ | （[出典](https://awanonoraneko.hatenadiary.com/entry/50086751)） |
+| 2013-12-22-鳴門市大麻町　天河別神社（追記） | （[出典](https://goutara.blogspot.com/2013/12/blog-post_22.html)） |
+| 2024-10-24-徹底的隠蔽!ニギハヤヒはヤマト王権の初代統治者 |  |
+| 2016-07-02-野見宿禰から繋がる天神村の天満天神 | （[出典](https://awa-otoko.hatenablog.com/entry/2016/07/02/002804)） |
+| 2015-01-11-大日孁命（おおひるめ）の本当の姿は⁈ | （[出典](https://awa-otoko.hatenablog.com/entry/2015/01/11/220506)） |
+| 2012-12-09-八人塚古墳見学会報告の追記というか、若杉山遺跡について | （[出典](https://goutara.blogspot.com/2012/12/blog-post_9.html)） |
+| 2012-03-27-水主神社（東かがわ市）（１） | （[出典](https://goutara.blogspot.com/2012/03/blog-post_27.html)） |
+| 2009-09-14-式内社　水主神社　香川県東かがわ市 | （[出典](https://awanonoraneko.hatenadiary.com/entry/49085310)） |
+| 2024-10-17-温泉の古代史：三大古湯を文献で紐解く | 2025-08-14-「朱」の起源-１：丹生神社（伊勢国） |
+| 2025-06-04-「縄文美」-２.長野土偶と土器 |  |
+| 2014-12-04-廣濱大明神（広濱神社、矢野古墳） | （[出典](https://awa-otoko.hatenablog.com/entry/2014/12/04/221456)） |
+| 2012-05-14-鳥の一族　９　賀茂（葵）祭 | （[出典](https://awanonoraneko.hatenadiary.com/entry/52962970)） |
+| 2011-08-25-そうだ、葉っぱを売ろう | （[出典](https://goutara.blogspot.com/2011/08/blog-post_25.html)） |
 
 ---
 *※本稿は[[阿波・畿内土器編年比較論]]から詳細化・分割された専門論考である。*

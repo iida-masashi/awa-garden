@@ -4,6 +4,8 @@ tags: [地名/山名, 資料/fusa]
 分類: 理論・研究
 evidence_type: blog_hypothesis
 confidence: 2
+group: 理論基盤・総論
+color: "#1565C0"
 ---
 # 千葉県の山名由来（fusa3部作）
 

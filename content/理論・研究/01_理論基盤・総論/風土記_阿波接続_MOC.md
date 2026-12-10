@@ -3,6 +3,8 @@ aliases: [風土記MOC, 風土記阿波接続, 古風土記阿波説, 風土記�
 tags: [MOC, 阿波説, 風土記, 逸文, 史料]
 分類: MOC
 created: 2026-06-03
+group: MOC / ハブ
+color: "#E74C3C"
 ---
 
 # 風土記_阿波接続_MOC

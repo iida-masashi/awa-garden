@@ -4,6 +4,8 @@ tags: [MOC, 人物/歴代天皇, 阿波説, 史料/古事記, 史料/日本書�
 分類: MOC
 evidence_type: "index"
 confidence: 3
+group: MOC / ハブ
+color: "#E74C3C"
 ---
 # 👑 歴代天皇 MOC
 

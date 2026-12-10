@@ -3,6 +3,8 @@ aliases: [四国式内社MOC, 四国式内社阿波接続, 四国阿波説式内
 tags: [MOC, 阿波説, 式内社, 四国, 讃岐, 伊予, 土佐]
 分類: MOC
 created: 2026-05-29
+group: MOC / ハブ
+color: "#E74C3C"
 ---
 
 # 四国式内社_阿波接続_MOC

@@ -5,6 +5,8 @@ tags: [MOC, 国造論, 国造本紀, 東遷論, 氏族/粟国造, 氏族/長国�
 地域: 全国（阿波接続を重点）
 evidence_type: primary_source_based / fringe_hypothesis
 confidence: 2
+group: MOC / ハブ
+color: "#E74C3C"
 ---
 
 # 🗺️ 国造MoC：阿波に接続する国造の系譜地図

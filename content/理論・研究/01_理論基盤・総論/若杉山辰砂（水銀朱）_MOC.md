@@ -3,6 +3,8 @@ aliases: [若杉山辰砂MOC, 水銀朱MOC, 辰砂ハブ, 若杉山MOC, 朱の�
 tags: [MOC, 阿波説, 考古学, 水銀朱, 辰砂, 若杉山, 経済基盤]
 分類: MOC
 created: 2026-06-03
+group: MOC / ハブ
+color: "#E74C3C"
 ---
 
 # 若杉山辰砂（水銀朱）_MOC

@@ -5,6 +5,8 @@ tags: [MOC, 渡来人, 渡来系氏族, 氏族/秦氏, 氏族/東漢氏, 氏族/
 地域: 全国（阿波・四国を重点）
 evidence_type: primary_source_based / blog_hypothesis
 confidence: 3
+group: MOC / ハブ
+color: "#E74C3C"
 ---
 
 # 🗺️ 渡来人・秦氏_MOC：阿波説における渡来系氏族の系譜地図

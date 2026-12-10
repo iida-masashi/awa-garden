@@ -2,6 +2,8 @@
 aliases: ["氏族系譜MOC", "氏族×祭祀×地理", "氏族統合MOC", "氏族祭祀地理MOC"]
 tags: [MOC, 氏族, 祭祀, 地理, 阿波説]
 分類: 統合MOC
+group: MOC / ハブ
+color: "#E74C3C"
 ---
 # 🏛 氏族 × 祭祀 × 地理 統合MOC
 

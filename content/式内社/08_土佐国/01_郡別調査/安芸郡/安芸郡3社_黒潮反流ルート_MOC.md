@@ -9,6 +9,8 @@ deities: []
 clans: []
 evidence_type: blog_hypothesis
 confidence: 2
+group: MOC / ハブ
+color: "#E74C3C"
 ---
 # 安芸郡3社と黒潮反流ルート：阿波海部郡→室戸→足摺→伊豆の海人移動軸
 

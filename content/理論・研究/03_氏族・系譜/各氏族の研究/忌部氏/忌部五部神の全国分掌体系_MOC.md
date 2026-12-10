@@ -3,6 +3,8 @@ aliases: [忌部五部神, 五部神MOC, 忌部全国分掌]
 tags: [MOC, 阿波説, 忌部氏, 古語拾遺, 五部神]
 分類: MOC
 created: 2026-06-14
+group: MOC / ハブ
+color: "#E74C3C"
 ---
 
 # 忌部五部神の全国分掌体系_MOC

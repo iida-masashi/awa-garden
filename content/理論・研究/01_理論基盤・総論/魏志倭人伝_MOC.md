@@ -3,6 +3,8 @@ aliases: [魏志倭人伝MOC, 倭人伝MOC, 魏志倭人伝原文MOC, 倭人伝�
 tags: [MOC, 阿波説, 史料/魏志倭人伝, 邪馬台国, 卑弥呼, 原文ナビ]
 分類: MOC
 created: 2026-06-03
+group: MOC / ハブ
+color: "#E74C3C"
 ---
 
 # 魏志倭人伝_MOC

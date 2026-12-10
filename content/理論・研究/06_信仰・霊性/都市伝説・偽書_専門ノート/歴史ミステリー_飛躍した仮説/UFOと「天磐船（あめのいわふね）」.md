@@ -4,6 +4,8 @@ tags: [神/天照大神, 氏族/阿波忌部, 史料/古事記, UFO, 天磐船, 
 分類: 理論・研究
 evidence_type: fringe_hypothesis
 confidence: 1
+group: 都市伝説・偽書
+color: "#E67E22"
 ---
 # 4. UFOと「天磐船（あめのいわふね）」
 

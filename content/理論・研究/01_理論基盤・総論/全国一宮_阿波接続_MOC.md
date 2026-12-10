@@ -3,6 +3,8 @@ aliases: [全国一宮MOC, 全国一宮阿波接続, 一宮阿波説MOC, 全国�
 tags: [MOC, 阿波説, 一宮, 名神大, 全国, 東遷]
 分類: MOC
 created: 2026-05-29
+group: MOC / ハブ
+color: "#E74C3C"
 ---
 
 # 全国一宮_阿波接続_MOC
