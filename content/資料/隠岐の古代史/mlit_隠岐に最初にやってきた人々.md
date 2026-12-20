@@ -1,11 +1,15 @@
 ---
-title: "001555749.pdf"
+title: "mlit_隠岐に最初にやってきた人々"
 source: "001555749.pdf"
 created_at: "2026-05-24T16:07:11Z"
 tags:
   - "local_file"
   - "office"
 ---
+
+<!-- awa-sources-status-note -->
+> [!note] 資料の位置づけ
+> - 外部原典URLは本ファイル内に記録がない（未確認／未取得）。外部資料を根拠にする主張は未確認として扱うこと。
 
 隠岐に最初にやってきた人々
 

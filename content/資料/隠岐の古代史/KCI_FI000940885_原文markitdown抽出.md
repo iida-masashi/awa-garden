@@ -1,11 +1,15 @@
 ---
-title: "KCI_FI000940885.pdf"
+title: "KCI_FI000940885_原文markitdown抽出"
 source: "D:\\Downloads\\KCI_FI000940885.pdf"
 created_at: "2026-05-24T16:19:22Z"
 tags:
   - "local_file"
   - "office"
 ---
+
+<!-- awa-sources-status-note -->
+> [!note] 資料の位置づけ
+> - 外部原典URLは本ファイル内に記録がない（未確認／未取得）。外部資料を根拠にする主張は未確認として扱うこと。
 
 〈
 

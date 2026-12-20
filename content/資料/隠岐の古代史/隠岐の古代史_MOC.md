@@ -7,6 +7,10 @@ tags: [MOC, 地域/隠岐, 神/水若酢命, 神/焼火神, 史料/伊未自由�
 evidence_type: "secondary_through_references"
 ---
 
+<!-- awa-sources-status-note -->
+> [!note] 資料の位置づけ
+> - 外部原典URLは本ファイル内に記録がない（未確認／未取得）。外部資料を根拠にする主張は未確認として扱うこと。
+
 # 🗺 隠岐の古代史 取込み MOC
 
 > [!abstract] このフォルダの役割
