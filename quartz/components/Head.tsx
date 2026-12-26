@@ -30,6 +30,46 @@ export default (() => {
     const socialUrl =
       fileData.slug === "404" ? url.toString() : joinSegments(url.toString(), fileData.slug!)
 
+
+    // Canonical URL and structured data (JSON-LD) for search engines.
+    // Only real page data is used; no author or dates are invented.
+    const slug = fileData.slug ?? ""
+    const canonicalPath =
+      slug === "index" ? "" : slug.endsWith("/index") ? slug.slice(0, -"index".length) : slug
+    const canonicalUrl =
+      cfg.baseUrl && slug !== "404"
+        ? encodeURI(joinSegments(url.toString(), canonicalPath) + (canonicalPath === "" ? "/" : ""))
+        : null
+    const siteUrl = cfg.baseUrl ? encodeURI(joinSegments(url.toString(), "") + "/") : null
+    const pageTitle = fileData.frontmatter?.title ?? title
+    const isCollectionPage = slug.endsWith("/index") || slug.startsWith("tags/")
+    const modifiedDate = fileData.dates?.modified
+    const structuredData =
+      canonicalUrl === null
+        ? null
+        : slug === "index"
+          ? {
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: cfg.pageTitle,
+              url: canonicalUrl,
+              description,
+              inLanguage: "ja-JP",
+            }
+          : {
+              "@context": "https://schema.org",
+              "@type": isCollectionPage ? "CollectionPage" : "Article",
+              ...(isCollectionPage ? { name: pageTitle } : { headline: pageTitle }),
+              description,
+              url: canonicalUrl,
+              mainEntityOfPage: canonicalUrl,
+              isPartOf: { "@type": "WebSite", name: cfg.pageTitle, url: siteUrl },
+              inLanguage: "ja-JP",
+              ...(modifiedDate instanceof Date && !isNaN(modifiedDate.getTime())
+                ? { dateModified: modifiedDate.toISOString() }
+                : {}),
+            }
+
     const usesCustomOgImage = false
     const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
 
@@ -83,6 +123,16 @@ export default (() => {
         <link rel="icon" href={iconPath} />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
+        {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
+        {structuredData && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+            }}
+          />
+        )}
+
 
         {css.map((resource) => CSSResourceToStyleElement(resource, true))}
         {js
