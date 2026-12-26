@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -12,7 +13,7 @@ permissions:
 
 concurrency:
   group: "pages"
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -20,14 +21,29 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          fetch-depth: 0 # Fetch all history for git info
+          fetch-depth: 0
       - uses: actions/setup-node@v7
         with:
           node-version: 22
+          cache: npm
       - name: Install Dependencies
         run: npm ci
+      - name: Restore parse cache
+        id: parse-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .quartz-parse-cache
+          key: quartz-parse-cache-${{ hashFiles('quartz.config.ts', 'package-lock.json', 'quartz/**/*.ts') }}-${{ github.sha }}
+          restore-keys: |
+            quartz-parse-cache-${{ hashFiles('quartz.config.ts', 'package-lock.json', 'quartz/**/*.ts') }}-
       - name: Build Quartz
-        run: npx quartz build
+        run: npx quartz build --concurrency=1 --parse-cache .quartz-parse-cache
+      - name: Save parse cache
+        if: success() && steps.parse-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .quartz-parse-cache
+          key: quartz-parse-cache-${{ hashFiles('quartz.config.ts', 'package-lock.json', 'quartz/**/*.ts') }}-${{ github.sha }}
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
