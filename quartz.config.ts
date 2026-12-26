@@ -104,6 +104,7 @@ const config: QuartzConfig = {
       Plugin.Favicon(),
       Plugin.NotFoundPage(),
       Plugin.GoogleVerification(),
+      Plugin.RobotsTxt(),
     ],
   },
 }
