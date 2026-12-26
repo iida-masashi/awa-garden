@@ -9,7 +9,7 @@ import * as Plugin from "./quartz/plugins"
 const config: QuartzConfig = {
   configuration: {
     pageTitle: "阿波説デジタルガーデン",
-    pageTitleSuffix: "",
+    pageTitleSuffix: " | 阿波説デジタルガーデン",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
