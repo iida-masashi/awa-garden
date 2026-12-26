@@ -21146,3 +21146,12 @@ alias個別判断のうち人物・神名・概念9種（三輪明神、倭大�
 - トップページ正本をgarden側 `content/index.md` からvault側 `_work/seo/index.md` へ移管し、frontmatter `description` を追加した（専門ノート1,454件・資料4,551件は2026-12-26実測。阿波説は少数説であり、政治的中枢の直接証明はなく、査読付き支持は未確認である旨を説明文にも明記）。同期スクリプト `_work/_sync_to_quartz.py` の `MIRROR_FILES` と `.github/workflows/sync-and-deploy.yml` の `paths` に `_work/seo/index.md` を登録した。
 - 専門ノート全件（式内社595・理論研究786・学術基盤73、計1,454件）と阿波説ポータルへfrontmatter `description` を付与した。生成スクリプトは `_work/seo/add_descriptions.py`（religion版を適応。要旨callout・冒頭文からの抽出のみで新たな主張は作らず、留保のない強い断定文は除外）。自動抽出1,439件、リンク集・索引ノート15件とポータル1件は手作業で付与。適用前に全対象をバックアップし、適用後はfrontmatter構文（YAML）・BOM・差分がdescription行のみであることを全件検証した。
 - audit_linksは未解決40件・曖昧4件・placeholder 6件で作業前と同数（CHANGELOG発1件は2026-12-26決定により無視）。ローカルQuartzビルドは未実施のため、生成HTMLでのmeta最終確認は未検証。
+
+### 2026-12-26: トップページtitle追加と件数表記の追随（全体6,020件）
+
+<!-- vault-entry-id: final-integration-awa-2026-12-26 -->
+
+- トップページ正本 `_work/seo/index.md` のfrontmatterへ `title`（阿波国（徳島）と記紀神話を検証する研究ノート群）を追加した。
+- 件数表記を2026-12-26実測へ追随した。専門ノート1,454件（式内社595・理論・研究786・学術基盤73）と資料4,551件は不変。トップページ正本の追加によりルート・その他は14件から15件（ルート6・`.github/`1・`_work/`4・`templates/`4）、Vault全体は6,019件から6,020件となった。READMEと阿波説ポータルの表記を是正した（未リンク資料481件は2026-12-20実測のまま日付を明記）。
+- 監査：未解決リンク40件（全て資料内）・曖昧4件・placeholder6件・未リンク資料候補481件で従来と同数であり、新規問題はない（CHANGELOG分1件は2026-12-26決定により無視）。
+- Pushはしていない（ローカル変更のみ）。
