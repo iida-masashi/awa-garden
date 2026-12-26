@@ -105,4 +105,9 @@ export const BuildArgv = {
     number: true,
     describe: "how many threads to use to parse notes",
   },
+  parseCache: {
+    string: true,
+    describe:
+      "directory for the content-hash parse cache (unchanged files skip re-parsing; concurrency=1 only)",
+  },
 }

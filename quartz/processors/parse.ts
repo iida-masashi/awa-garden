@@ -13,6 +13,8 @@ import workerpool, { Promise as WorkerPromise } from "workerpool"
 import { QuartzLogger } from "../util/log"
 import { trace } from "../util/trace"
 import { BuildCtx, WorkerSerializableBuildCtx } from "../util/ctx"
+import { ParseCache } from "../util/parseCache"
+import fs from "fs"
 import { styleText } from "util"
 
 export type QuartzMdProcessor = Processor<MDRoot, MDRoot, MDRoot>
@@ -158,13 +160,64 @@ export async function parseMarkdown(ctx: BuildCtx, fps: FilePath[]): Promise<Pro
   log.start(`Parsing input files using ${concurrency} threads`)
   if (concurrency === 1) {
     try {
-      const mdRes = await createFileParser(ctx, fps)(createMdProcessor(ctx))
-      res = await createMarkdownParser(ctx, mdRes)(createHtmlProcessor(ctx))
+      // チャンクごとにHTML変換まで進めてMarkdown ASTを解放する。
+      // コンテンツハッシュparseキャッシュ（--parse-cache指定時のみ）:
+      // 変更のないファイルは再変換せず、保存済みhast＋dataを復元する。
+      // リンク解決が変わったファイルは検証で弾かれて再parseされる。
+      const mdProcessor = createMdProcessor(ctx)
+      const htmlProcessor = createHtmlProcessor(ctx)
+      const parseCache = argv.parseCache ? new ParseCache(ctx, argv.parseCache) : undefined
+      let processedFiles = 0
+      for (const chunk of chunks(fps, CHUNK_SIZE)) {
+        if (!parseCache) {
+          const mdRes = await createFileParser(ctx, chunk)(mdProcessor)
+          res.push(...(await createMarkdownParser(ctx, mdRes)(htmlProcessor)))
+        } else {
+          const chunkRes: (ProcessedContent | undefined)[] = new Array(chunk.length)
+          const missIdx: number[] = []
+          const missRaw = new Map<number, Buffer>()
+          for (let i = 0; i < chunk.length; i++) {
+            const raw = await fs.promises.readFile(chunk[i])
+            const hit = await parseCache.load(chunk[i], raw)
+            if (hit) {
+              chunkRes[i] = hit
+            } else {
+              missIdx.push(i)
+              missRaw.set(i, raw)
+            }
+          }
+          if (missIdx.length > 0) {
+            const missFps = missIdx.map((i) => chunk[i])
+            const mdRes = await createFileParser(ctx, missFps)(mdProcessor)
+            const htmlRes = await createMarkdownParser(ctx, mdRes)(htmlProcessor)
+            const byPath = new Map(htmlRes.map((c) => [c[1].data.filePath, c]))
+            for (const i of missIdx) {
+              const content = byPath.get(chunk[i])
+              if (content) {
+                chunkRes[i] = content
+                await parseCache.save(chunk[i], missRaw.get(i)!, content)
+              }
+            }
+          }
+          res.push(...chunkRes.filter((c): c is ProcessedContent => c !== undefined))
+        }
+        processedFiles += chunk.length
+        log.updateText(`parsed ${styleText("gray", `${processedFiles}/${fps.length}`)}`)
+      }
+      if (parseCache) {
+        const s = parseCache.stats
+        console.log(
+          `[parse-cache] hits=${s.hits} misses=${s.misses} invalid=${s.invalid} saved=${s.saved}`,
+        )
+      }
     } catch (error) {
       log.end()
       throw error
     }
   } else {
+    if (argv.parseCache) {
+      console.log("[parse-cache] concurrency>1では未対応のためキャッシュを使いません")
+    }
     await transpileWorkerScript()
     const pool = workerpool.pool("./quartz/bootstrap-worker.mjs", {
       minWorkers: "max",

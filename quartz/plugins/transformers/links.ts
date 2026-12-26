@@ -42,6 +42,13 @@ export const CrawlLinks: QuartzTransformerPlugin<Partial<Options>> = (userOpts) 
           return (tree: Root, file) => {
             const curSlug = simplifySlug(file.data.slug!)
             const outgoing: Set<SimpleSlug> = new Set()
+            // parseキャッシュ有効時のみ、リンク解決の検証用に
+            // 「変換前dest＋解決後href」を記録する（util/parseCache.ts参照）。
+            // キャッシュ保存時に取り除かれ、emit側には渡らない。
+            const cacheLinkEntries: { raw: string; resolved: string }[] | undefined = ctx.argv
+              .parseCache
+              ? []
+              : undefined
 
             const transformOptions: TransformOptions = {
               strategy: opts.markdownLinkResolution,
@@ -103,11 +110,13 @@ export const CrawlLinks: QuartzTransformerPlugin<Partial<Options>> = (userOpts) 
                   isAbsoluteUrl(dest, { httpOnly: false }) || dest.startsWith("#")
                 )
                 if (isInternal) {
+                  const rawDest = dest
                   dest = node.properties.href = transformLink(
                     file.data.slug!,
                     dest,
                     transformOptions,
                   )
+                  cacheLinkEntries?.push({ raw: rawDest, resolved: dest })
 
                   // url.resolve is considered legacy
                   // WHATWG equivalent https://nodejs.dev/en/api/v18/url/#urlresolvefrom-to
@@ -149,17 +158,25 @@ export const CrawlLinks: QuartzTransformerPlugin<Partial<Options>> = (userOpts) 
 
                 if (!isAbsoluteUrl(node.properties.src, { httpOnly: false })) {
                   let dest = node.properties.src as RelativeURL
+                  const rawDest = dest
                   dest = node.properties.src = transformLink(
                     file.data.slug!,
                     dest,
                     transformOptions,
                   )
                   node.properties.src = dest
+                  cacheLinkEntries?.push({ raw: rawDest, resolved: dest })
                 }
               }
             })
 
             file.data.links = [...outgoing]
+            if (cacheLinkEntries) {
+              file.data.__cacheLinkMeta = {
+                strategy: opts.markdownLinkResolution,
+                entries: cacheLinkEntries,
+              }
+            }
           }
         },
       ]
@@ -170,5 +187,10 @@ export const CrawlLinks: QuartzTransformerPlugin<Partial<Options>> = (userOpts) 
 declare module "vfile" {
   interface DataMap {
     links: SimpleSlug[]
+    // parseキャッシュ用の一時メタデータ（保存時に取り除かれる）
+    __cacheLinkMeta: {
+      strategy: TransformOptions["strategy"]
+      entries: { raw: string; resolved: string }[]
+    }
   }
 }

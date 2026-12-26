@@ -13,6 +13,8 @@ export interface Argv {
   wsPort: number
   remoteDevHost?: string
   concurrency?: number
+  // コンテンツハッシュparseキャッシュの保存先ディレクトリ（未指定で無効）
+  parseCache?: string
 }
 
 export type BuildTimeTrieData = QuartzPluginData & {
