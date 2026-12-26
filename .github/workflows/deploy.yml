@@ -37,7 +37,7 @@ jobs:
           restore-keys: |
             quartz-parse-cache-${{ hashFiles('quartz.config.ts', 'package-lock.json', 'quartz/**/*.ts') }}-
       - name: Build Quartz
-        run: npx quartz build --concurrency=1 --parse-cache .quartz-parse-cache
+        run: node ./quartz/bootstrap-cli.mjs build --concurrency=1 --parse-cache .quartz-parse-cache
       - name: Save parse cache
         if: success() && steps.parse-cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
