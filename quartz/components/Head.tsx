@@ -123,6 +123,9 @@ export default (() => {
         <link rel="icon" href={iconPath} />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
+        {(fileData.slug ?? "").startsWith("資料/") && (
+          <meta name="robots" content="noindex, follow" />
+        )}
         {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
         {structuredData && (
           <script
