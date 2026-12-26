@@ -1,4 +1,5 @@
 ---
+description: "権威データ：式内社データベース（shikinaisya.net、全国式内社データ・約3,400件）"
 aliases: []
 tags: [精査, 式内社, 阿波国]
 分類: 精査資料

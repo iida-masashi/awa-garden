@@ -21136,3 +21136,13 @@ alias個別判断のうち人物・神名・概念9種（三輪明神、倭大�
 - 表セル内wikilinkのエスケープ（専門ノート48ファイル76行・76箇所）：`表示` を `表示` へ機械修正した。監査集計74行は既エスケープ `\|` を含む行を除外した数で、混在2行（熊野那智大社207・228行）にも未エスケープがあったため実対象は76行。コードブロック内・既エスケープは対象外。1ファイル先行確認後に残りへ適用し、修正後の表行未エスケープ残件は0行。
 - 死にwhitelistパスの除去：`資料/邦国之大典：平安時代の公式文書が語る神社の格.md` は不在で、実体は式内社配下（`式内社/01_阿波国/03_伝承・研究資料/八倉比売神社研究/`）にあり既に同期対象のため、`_work/_sync_to_quartz.py` の SHIRYO_ROOT_FILES と `.github/workflows/sync-and-deploy.yml` の paths から同パスだけを除去した。公開範囲は広げていない。
 - 検証：audit_links.py 再実行で wikilink 46,553・未解決390・曖昧4・未リンク資料481で監査時と不変。同一視12種・元宮論4種・未リンク481件は保持し、文字化け再取得・曖昧リンク・履歴見出し・重複統合には触れていない。バックアップは監査フォルダ `backup-mech-fix-2026-12-20/`（53ファイル、うち変更52ファイル）。
+
+### 2026-12-26: awa-garden SEO対応（トップページ正本移管・description全件付与）
+
+<!-- vault-entry-id: seo-improvement-awa-2026-12-26 -->
+
+公開サイト（awa-garden）の検索エンジン露出改善として、religion-gardenと同様のSEO対応を実施した（本人指示「Pushして」2026-12-26によりPush）。
+
+- トップページ正本をgarden側 `content/index.md` からvault側 `_work/seo/index.md` へ移管し、frontmatter `description` を追加した（専門ノート1,454件・資料4,551件は2026-12-26実測。阿波説は少数説であり、政治的中枢の直接証明はなく、査読付き支持は未確認である旨を説明文にも明記）。同期スクリプト `_work/_sync_to_quartz.py` の `MIRROR_FILES` と `.github/workflows/sync-and-deploy.yml` の `paths` に `_work/seo/index.md` を登録した。
+- 専門ノート全件（式内社595・理論研究786・学術基盤73、計1,454件）と阿波説ポータルへfrontmatter `description` を付与した。生成スクリプトは `_work/seo/add_descriptions.py`（religion版を適応。要旨callout・冒頭文からの抽出のみで新たな主張は作らず、留保のない強い断定文は除外）。自動抽出1,439件、リンク集・索引ノート15件とポータル1件は手作業で付与。適用前に全対象をバックアップし、適用後はfrontmatter構文（YAML）・BOM・差分がdescription行のみであることを全件検証した。
+- audit_linksは未解決40件・曖昧4件・placeholder 6件で作業前と同数（CHANGELOG発1件は2026-12-26決定により無視）。ローカルQuartzビルドは未実施のため、生成HTMLでのmeta最終確認は未検証。
