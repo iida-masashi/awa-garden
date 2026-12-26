@@ -39,6 +39,12 @@ const defaultOptions: Options = {
   includeEmptyFiles: true,
 }
 
+
+// Source/evidence pages (under 資料/) are published for traceability but
+// excluded from search indexing (noindex in Head.tsx) and from the sitemap
+// and RSS feed, so specialist notes are the search entry points.
+const isSourcePage = (slug: string): boolean => slug.startsWith("資料/")
+
 function generateSiteMap(cfg: GlobalConfiguration, idx: ContentIndexMap): string {
   const base = cfg.baseUrl ?? ""
   const createURLEntry = (slug: SimpleSlug, content: ContentDetails): string => `<url>
@@ -46,6 +52,7 @@ function generateSiteMap(cfg: GlobalConfiguration, idx: ContentIndexMap): string
     ${content.date && `<lastmod>${content.date.toISOString()}</lastmod>`}
   </url>`
   const urls = Array.from(idx)
+    .filter(([slug]) => !isSourcePage(slug))
     .map(([slug, content]) => createURLEntry(simplifySlug(slug), content))
     .join("")
   return `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${urls}</urlset>`
@@ -63,6 +70,7 @@ function generateRSSFeed(cfg: GlobalConfiguration, idx: ContentIndexMap, limit?:
   </item>`
 
   const items = Array.from(idx)
+    .filter(([slug]) => !isSourcePage(slug))
     .sort(([_, f1], [__, f2]) => {
       if (f1.date && f2.date) {
         return f2.date.getTime() - f1.date.getTime()
