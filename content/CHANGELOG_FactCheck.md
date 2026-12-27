@@ -8,6 +8,17 @@ title: "CHANGELOG: ファクトチェック＆監査履歴"
 
 ---
 
+### 2026-12-27: フォルダ概要ページ案Dをawaへ適用（50フォルダ）
+
+<!-- vault-entry-id: folder-overview-awa-2026-12-27 -->
+
+- 本人指示（2026-12-27「この方式はCpgとAwaにも適用して」）により、religionで実施したフォルダ概要ページ案Dをawaへ適用した。概要文の正本を `_work/folder_overviews/<フォルダパス>.md`（frontmatter: title・description・folderTable: true、本文に {{count}} 可）に置き、同期スクリプト `_work/_sync_to_quartz.py` の `generate_folder_overviews` が孤児content削除後・sanitize前にサブフォルダ別件数表と収録ノート一覧表（名称・分類・confidence・要旨、120件超は件数表のみ）をfrontmatterから生成して `content/<フォルダ>/index.md` を書き出す。列はfrontmatter実測（専門ノート1,454件：description 100%・分類 98.7%・confidence 87.1%・検証日 0%）に基づき、検証日列は使わない。
+- 対象は学術基盤（73件）・式内社（595件）・理論・研究（786件）のトップ3件と第2階層47件（学術基盤5・式内社36・理論・研究6。式内社は番号28が安芸国・能登国の2件あるため36フォルダで、合計50フォルダ）。資料/ は検索対象外化済みのため概要対象にしない。120件超（式内社595・理論・研究786・01_阿波国146・01_理論基盤・総論134・03_氏族・系譜372）は件数表のみ、06_信仰・霊性118件以下は一覧表付き。
+- 概要文は収録範囲・分類・件数・入口リンクのみとし、阿波説の評価留保（少数説、政治的中枢の直接証明なし、査読付き支持未確認）をトップ3件と反証と課題に明記した。判定は既存ポータル・目次へリンクする。
+- garden側は awa-garden PR #30 で `quartz/components/pages/FolderContent.tsx` のみ改修（religion-garden PR #22と同一差分、folderTable: true のとき標準PageListを止める。content/配下は不変）し、先にマージ・デプロイした。
+- 概要文だけの変更は sync workflow の paths（`_work/folder_overviews/**` を含まない）では同期が起動しないため、CHANGELOG追記とセットで変更する運用を同期スクリプトのコメントに明記した。workflowファイルはclassic PAT（workflowスコープなし）では書けない。
+- 専門ノート件数・ポータル・README・Vault MCP索引への波及はない（概要文は `_work/` 配下で、Vault MCP索引は `_work/` をskipする）。監査 audit_links（既定範囲）で未解決リンク40件は不変（CHANGELOG分1件は無視対象）。ローカルで同期スクリプトを仮content先へ実行し、生成index.md 50件のfolderTable・件数・一覧表を確認した。
+
 ### 2026-12-26: Vault MCP の search と neighbors の改善
 
 <!-- vault-entry-id: mcp-search-neighbors-2026-12-26 -->
