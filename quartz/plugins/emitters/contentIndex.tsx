@@ -146,15 +146,23 @@ export const ContentIndex: QuartzEmitterPlugin<Partial<Options>> = (opts) => {
       }
 
       const fp = joinSegments("static", "contentIndex") as FullSlug
+      // 資料/ は contentIndex.json に含めない（2026-12-27）。
+      // このJSONは全ページで fetch され、検索（FlexSearch）・Explorer・Graph が
+      // 共通で使う。資料の全文（religionで約7,000万字）が入ると転送・JSON解析・
+      // 索引構築が支配的になり検索が非常に遅くなる。資料ページ自体は公開のままで、
+      // 専門ノート本文のエビデンスリンクから到達できる。sitemap/RSSは従来どおり
+      // linkIndex 側で除外済みであり、この絞り込みの影響を受けない。
       const simplifiedIndex = Object.fromEntries(
-        Array.from(linkIndex).map(([slug, content]) => {
-          // remove description and from content index as nothing downstream
-          // actually uses it. we only keep it in the index as we need it
-          // for the RSS feed
-          delete content.description
-          delete content.date
-          return [slug, content]
-        }),
+        Array.from(linkIndex)
+          .filter(([slug]) => !isSourcePage(slug))
+          .map(([slug, content]) => {
+            // remove description and from content index as nothing downstream
+            // actually uses it. we only keep it in the index as we need it
+            // for the RSS feed
+            delete content.description
+            delete content.date
+            return [slug, content]
+          }),
       )
 
       yield write({
