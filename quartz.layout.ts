@@ -43,6 +43,8 @@ export const defaultContentPageLayout: PageLayout = {
     Component.TagList(),
     // 記事タイトル直下のSNSシェアボタン。トップページにも表示
     Component.ShareButtons(),
+    // モバイル用目次（折りたたみ式、本文前）。デスクトップは右サイドバーの目次を使う
+    Component.MobileOnly(Component.TableOfContents()),
   ],
   left: [
     Component.PageTitle(),
@@ -61,10 +63,11 @@ export const defaultContentPageLayout: PageLayout = {
     Component.Explorer(),
   ],
   right: [
-    Component.Graph(),
+    // Graphと最近のノートはモバイルでは非表示（右サイドバーの横圧縮を避ける）
+    Component.DesktopOnly(Component.Graph()),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
-    Component.RecentNotes({ title: "最近のノート", limit: 20 }),
+    Component.DesktopOnly(Component.RecentNotes({ title: "最近のノート", limit: 20 })),
   ],
 }
 
