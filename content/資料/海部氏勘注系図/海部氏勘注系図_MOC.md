@@ -7,6 +7,14 @@ tags: [MOC, 史料/海部氏系図, 史料/勘注系図, 氏族/海部氏, 氏�
 evidence_type: "secondary_through_references"
 ---
 
+<!-- awa-provenance-2026-12-29-p1 -->
+> [!note] 来歴（2026-12-29精査・P1補完）
+> - 原典URL: 未確認（ファイル内に原典URLの明記なし。本文中の参照URLは原典と断定しない）
+> - 取得日: 未確認（ファイル内に取得日の記録なし）
+> - 取得経路: 未確認（ファイル内に取得経路の記録なし）
+> - エビデンス水準: frontmatter evidence_type=secondary_through_references（水準の詳細は本文注記に従う）
+> - 既存の冒頭注記・frontmatterと併せて読むこと。未確認項目は推測で補っていない。
+
 # 🗺 海部氏勘注系図 取込み MOC
 
 > [!abstract] このフォルダの役割

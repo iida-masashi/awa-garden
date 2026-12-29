@@ -7,6 +7,14 @@ tags:
   - "general"
 ---
 
+<!-- awa-provenance-2026-12-29-p2 -->
+> [!note] 来歴（2026-12-29精査・P2補完）
+> - 原典URL: https://www.inoueyukari.net/theokiislandslullaby-inoueyukari
+> - 取得日: 未確認（frontmatter created_at=2026-05-24T16:13:46Z はファイル記録日であり、取得日と同一かは未確認）
+> - 取得経路: 未確認（ファイル内に取得経路の記録なし）
+> - エビデンス水準: 未確認（ファイル内にエビデンス水準の明記なし）
+> - 既存の冒頭注記・frontmatterと併せて読むこと。未確認項目は推測で補っていない。
+
 隠岐の子守唄  The Oki Islands lullab
 
 ​​
