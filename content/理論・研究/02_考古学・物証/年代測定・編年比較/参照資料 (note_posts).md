@@ -6,7 +6,7 @@ tags: [氏族/阿波忌部, 史料/古事記, 物証/古墳, 神/大国主]
 location: []
 epoch: ""
 deities: ["大国主"]
-clans: ["[[阿波忌部氏伝承詳細|阿波忌部]]"]
+clans: ["[[阿波忌部氏伝承|阿波忌部]]"]
 evidence_type: "archaeological_evidence"
 confidence: 5
 group: 考古学・物証

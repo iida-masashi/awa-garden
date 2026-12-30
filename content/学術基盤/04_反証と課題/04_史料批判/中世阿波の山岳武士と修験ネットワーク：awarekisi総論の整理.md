@@ -5,6 +5,7 @@ tags: [史料批判, 中世阿波, 山岳武士, 修験, 忌部五雲, awarekisi
 分類: 理論・研究
 group: 理論基盤・総論
 color: "#1565C0"
+confidence: 2
 ---
 # 中世阿波の山岳武士と修験ネットワーク：awarekisi総論の整理
 

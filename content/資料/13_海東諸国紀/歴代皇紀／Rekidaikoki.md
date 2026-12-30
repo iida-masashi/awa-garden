@@ -163,7 +163,7 @@ Local Classification Number
 
 License
 
-![](images/01_Tamazato Collection_2d77eb7c.png) 
+![](images/01_Tamazato_Collection_2d77eb7c.png) 
 
 玉里文庫・天の部
 
