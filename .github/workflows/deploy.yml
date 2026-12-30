@@ -26,8 +26,12 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - name: Install Dependencies
-        run: npm ci
+      # npm ci（実測5-6秒）とparseキャッシュ復元（実測2-4秒）は独立のため並行実行する
+      # （2026-12-31高速化）。終了コードはステータスファイルで受け取り、Build前に待つ。
+      - name: Install Dependencies (parallel with parse cache restore)
+        run: |
+          rm -f "$RUNNER_TEMP/npm-ci.status"
+          nohup sh -c 'npm ci > "$RUNNER_TEMP/npm-ci.log" 2>&1; echo $? > "$RUNNER_TEMP/npm-ci.status"' >/dev/null 2>&1 &
       - name: Restore parse cache
         id: parse-cache
         uses: actions/cache/restore@v4
@@ -36,6 +40,14 @@ jobs:
           key: quartz-parse-cache-${{ hashFiles('quartz.config.ts', 'package-lock.json', 'quartz/**/*.ts') }}-${{ github.sha }}
           restore-keys: |
             quartz-parse-cache-${{ hashFiles('quartz.config.ts', 'package-lock.json', 'quartz/**/*.ts') }}-
+      - name: Wait for Install Dependencies
+        run: |
+          for i in $(seq 1 120); do
+            [ -f "$RUNNER_TEMP/npm-ci.status" ] && break
+            sleep 2
+          done
+          cat "$RUNNER_TEMP/npm-ci.log"
+          test "$(cat "$RUNNER_TEMP/npm-ci.status")" = "0"
       - name: Build Quartz
         run: node ./quartz/bootstrap-cli.mjs build --concurrency=1 --parse-cache .quartz-parse-cache
       - name: Save parse cache
