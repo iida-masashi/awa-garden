@@ -22,7 +22,7 @@ paid_service_used: false
 > [!note] 来歴（千葉県の忌部徹底調査・分担A）
 > - 原典URL: https://www.city.chiba.jp:443/chiba-shi/kanren/summit/documents/higurashi-toueishiryou.pdf
 > - 取得日: 2026-12-30
-> - 取得経路: convMD（--no-parallel-fallback、Gemini不使用）
+> - 取得経路: 保存ツール（--no-parallel-fallback、Gemini不使用）
 > - エビデンス水準: 公式資料PDFのテキスト抽出（2ページはテキストなしで未読。粟飯原丈二郎は『千葉妙見大縁起絵巻』図版キャプション）
 > - 画像バイナリと.convmd.dbは除去済み（画像埋め込み行も除去）
 

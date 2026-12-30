@@ -8,7 +8,7 @@ tags:
 published_at: "2023-01-01"
 ---
 
-> エビデンス水準：公的機関解説本文（徳島県立博物館）。原典URL：https://museum.bunmori.tokushima.jp/museum_documents/museumnews/mnews128/128_7_qa.html。取得日：2026-12-29。取得経路：convMD。
+> エビデンス水準：公的機関解説本文（徳島県立博物館）。原典URL：https://museum.bunmori.tokushima.jp/museum_documents/museumnews/mnews128/128_7_qa.html。取得日：2026-12-29。取得経路：保存ツール。
 
 # Q.家の裏に「おふなとさん」と言う神様の祠(ほこら)があります。何の神様ですか？【リファレンスQandA】
 

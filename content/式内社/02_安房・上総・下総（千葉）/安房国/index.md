@@ -1,7 +1,7 @@
 ---
 title: 安房国
 description: "安房国の式内社・関連社の専門ノートを収録するフォルダです。"
-folderTable: true
+フォルダ一覧表示
 ---
 
 # 安房国

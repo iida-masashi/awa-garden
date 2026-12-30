@@ -25,7 +25,7 @@ pages: "3"
 > [!note] 来歴・位置づけ
 > - 原典URL: https://dl.ndl.go.jp/pid/2538213 （3コマ）
 > - 取得日: 2026-12-29
-> - 取得経路: convMD `--ocr --ocr-engine honkoku --pages 3 --workers 1`（honkoku-ocr-py 0.4.0・モデルv19、順次実行、約208秒）
+> - 取得経路: 保存ツール `--ocr --ocr-engine honkoku --pages 3 --workers 1`（honkoku-ocr-py 0.4.0・モデルv19、順次実行、約208秒）
 > - エビデンス水準: OCR翻刻・未校閲（標本1コマのみ）。既存Gemini OCR翻刻 安房国忌部家系_NDL小杉写し_OCR翻刻（高山・岡嶋） と読みが異なる箇所がある
 > - 画像埋め込みは除去した。画像は `~/workspace/awa-anbo-inbe-2026-12-29/convmd/安房国忌部家系/images/page_0003.jpg` にローカル保持
 

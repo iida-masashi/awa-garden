@@ -99,21 +99,21 @@ awarekisi.jp の「山を介して読み解く中世阿波」は、守護大名�
 
 ## 7. 出典表
 
-取得日はいずれも2026-12-29、取得経路はconvMD抽出である。エビデンス水準はWeb記事本文であり、翻刻・現代語訳・解説を含む場合はサイト側の提示で、原典との逐語照合は未実施であるawarekisi_索引。
+取得日はいずれも2026-12-29、取得経路は保存ツールで抽出である。エビデンス水準はWeb記事本文であり、翻刻・現代語訳・解説を含む場合はサイト側の提示で、原典との逐語照合は未実施であるawarekisi_索引。
 
 | エビデンス | 原典URL | エビデンス水準 |
 |---|---|---|
-| 山を介して読み解く中世阿波 | https://awarekisi.jp/awasangaku.html | Web記事本文（convMD抽出、翻刻・現代語訳はサイト側提示・逐語照合未実施） |
-| まとめ 山を介して読み解く中世阿波 | https://awarekisi.jp/11_matome.html | Web記事本文（convMD抽出） |
-| 阿波の山岳武士と修験ネットワーク 山を介して読み解く中世阿波――セミナー資料（awasangakubusi） | https://awarekisi.jp/awasangakubusi.html | Web記事本文（convMD抽出） |
-| 戦国阿波の修験ネットワークと気延山の深層 | https://awarekisi.jp/awasensyuubou.html | Web記事本文（convMD抽出、法度の翻刻・解説はサイト側提示・逐語照合未実施） |
-| 忌部五雲の深層 木屋平から吉野川流域へ展開した山岳祭祀ネットワーク | https://awarekisi.jp/goun.html | Web記事本文（convMD抽出） |
-| 田口氏と忌部五雲 | https://awarekisi.jp/tanokuti.html | Web記事本文（convMD抽出） |
-| 木屋平村史から読み解く阿波の山岳武士（06_koyadaira） | https://awarekisi.jp/06_koyadaira.html | Web記事本文（convMD抽出、村史引用はサイト側提示・逐語照合未実施） |
-| 美郷村史が語る「種野山の山岳武士」 | https://awarekisi.jp/misato.html | Web記事本文（convMD抽出、村史引用はサイト側提示・逐語照合未実施） |
-| 中世・近世初頭の阿波勝浦郡と山岳武士 | https://awarekisi.jp/katuura.html | Web記事本文（convMD抽出） |
-| 山を駆ける武士と津田湊 | https://awarekisi.jp/oogi.html | Web記事本文（convMD抽出） |
-| awarekisi_索引 | https://awarekisi.jp/ | 索引（各記事はWeb記事本文・convMD抽出） |
+| 山を介して読み解く中世阿波 | https://awarekisi.jp/awasangaku.html | Web記事本文（保存ツールで抽出、翻刻・現代語訳はサイト側提示・逐語照合未実施） |
+| まとめ 山を介して読み解く中世阿波 | https://awarekisi.jp/11_matome.html | Web記事本文（保存ツールで抽出） |
+| 阿波の山岳武士と修験ネットワーク 山を介して読み解く中世阿波――セミナー資料（awasangakubusi） | https://awarekisi.jp/awasangakubusi.html | Web記事本文（保存ツールで抽出） |
+| 戦国阿波の修験ネットワークと気延山の深層 | https://awarekisi.jp/awasensyuubou.html | Web記事本文（保存ツールで抽出、法度の翻刻・解説はサイト側提示・逐語照合未実施） |
+| 忌部五雲の深層 木屋平から吉野川流域へ展開した山岳祭祀ネットワーク | https://awarekisi.jp/goun.html | Web記事本文（保存ツールで抽出） |
+| 田口氏と忌部五雲 | https://awarekisi.jp/tanokuti.html | Web記事本文（保存ツールで抽出） |
+| 木屋平村史から読み解く阿波の山岳武士（06_koyadaira） | https://awarekisi.jp/06_koyadaira.html | Web記事本文（保存ツールで抽出、村史引用はサイト側提示・逐語照合未実施） |
+| 美郷村史が語る「種野山の山岳武士」 | https://awarekisi.jp/misato.html | Web記事本文（保存ツールで抽出、村史引用はサイト側提示・逐語照合未実施） |
+| 中世・近世初頭の阿波勝浦郡と山岳武士 | https://awarekisi.jp/katuura.html | Web記事本文（保存ツールで抽出） |
+| 山を駆ける武士と津田湊 | https://awarekisi.jp/oogi.html | Web記事本文（保存ツールで抽出） |
+| awarekisi_索引 | https://awarekisi.jp/ | 索引（各記事はWeb記事本文・保存ツールで抽出） |
 
 ## 関連ノート
 

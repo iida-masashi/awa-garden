@@ -2,7 +2,7 @@
 title: "徳島県立図書館 郷土古文書資料 MD化・現代語訳可否調査"
 source_url: "https://library.bunmori.tokushima.jp/digital/monjyo/kmonjyo.html"
 retrieved_at: "2026-12-29"
-acquisition: "convMD（一般Web抽出）＋一覧ページ本文確認＋標本PDFのconvMD変換試行"
+acquisition: "保存ツール（一般Web抽出）＋一覧ページ本文確認＋標本PDFの保存ツール変換試行"
 evidence_level: "所在調査のみ（本文未取得）"
 ---
 
@@ -10,7 +10,7 @@ evidence_level: "所在調査のみ（本文未取得）"
 
 > 原典URL: https://library.bunmori.tokushima.jp/digital/monjyo/kmonjyo.html
 > 一覧実体: https://library.bunmori.tokushima.jp/digital/monjyo/kmonjyo_list.html
-> 取得日: 2026-12-29／取得経路: convMD一般Web抽出と一覧ページ確認。Gemini APIは使用していない。
+> 取得日: 2026-12-29／取得経路: 保存ツール一般Web抽出と一覧ページ確認。Gemini APIは使用していない。
 > エビデンス水準: 所在調査のみ。本文の翻刻・逐語照合は未実施。
 
 ## 結論
@@ -19,8 +19,8 @@ evidence_level: "所在調査のみ（本文未取得）"
 |---|---|
 | 掲載件数 | 一覧ページで136件を確認（同一書名の巻別・重複表記を含む） |
 | 形式 | 標本確認した範囲では全てPDF.jsビューア経由のPDF。HTMLテキスト・翻刻テキストは確認できず |
-| テキスト層 | 標本『阿波志 一』（awasi1.pdf、127ページ）は画像のみでテキスト層なし。convMDは「OCR is required」でMD化不可 |
-| 暗号化 | 標本PDFは暗号化されており、convMDのページ指定分割も不可 |
+| テキスト層 | 標本『阿波志 一』（awasi1.pdf、127ページ）は画像のみでテキスト層なし。保存ツールは「OCR is required」でMD化不可 |
+| 暗号化 | 標本PDFは暗号化されており、保存ツールのページ指定分割も不可 |
 | Gemini APIなしのMD化 | 現行環境では不可。ローカルOCR（tesseract等）は未導入。くずし字・漢文の自動OCR精度も未検証 |
 | 現代語訳 | 本文テキストが得られないため、現時点では不可。翻刻済み本文が別途得られた資料から着手可能 |
 | 既存Vaultとの重複 | 『粟の落穂』は既に `資料/09_原典・史料現代語訳/` に収録済み。『阿波国杉之小山之記』関係も既存資料あり |
@@ -41,7 +41,7 @@ evidence_level: "所在調査のみ（本文未取得）"
 
 | 方法 | 可否 | 理由 |
 |---|---|---|
-| convMD直接変換 | 不可 | 画像PDFでテキスト層なし。標本で実証済み |
+| 保存ツール直接変換 | 不可 | 画像PDFでテキスト層なし。標本で実証済み |
 | テキスト抽出（pdftotext等） | 不可 | テキスト層がないため抽出対象がない |
 | ローカルOCR | 未導入・未検証 | tesseract未導入。くずし字・漢文では精度不足が見込まれるが、実測していない |
 | Gemini OCR | 使用しない | 本人決定（2026-12-27）により対象外 |

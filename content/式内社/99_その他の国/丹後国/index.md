@@ -1,7 +1,7 @@
 ---
 title: 丹後国
 description: "丹後国の式内社・関連社の専門ノートを収録するフォルダです。"
-folderTable: true
+フォルダ一覧表示
 ---
 
 # 丹後国

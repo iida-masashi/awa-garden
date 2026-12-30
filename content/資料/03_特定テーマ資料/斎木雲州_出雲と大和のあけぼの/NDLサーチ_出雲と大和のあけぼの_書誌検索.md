@@ -4,7 +4,7 @@ aliases: []
 tags: [資料/書誌検索, 斎木雲州, 出雲]
 source: "https://ndlsearch.ndl.go.jp/books/R100000002-I000009104148"
 取得日: "2026-12-30"
-取得経路: "国立国会図書館サーチAPI（custom.ndl-search、SRU dcndl）およびconvMD"
+取得経路: "国立国会図書館サーチAPI（custom.ndl-search、SRU dcndl）および保存ツール"
 ---
 
 # NDLサーチ『出雲と大和のあけぼの』書誌検索
@@ -44,6 +44,6 @@ source: "https://ndlsearch.ndl.go.jp/books/R100000002-I000009104148"
 
 | 項目 | 状態 |
 |---|---|
-| 書誌ページ | [[出雲と大和のあけぼの  丹後風土記の世界]] にconvMD保存（原典URL・取得日・取得経路をfrontmatterに記録） |
+| 書誌ページ | [[出雲と大和のあけぼの  丹後風土記の世界]] に保存済み（原典URL・取得日・取得経路を冒頭記録に記録） |
 | 本文 | 未取得。購入していない。デジタル公開は未確認 |
 | Vault内既存言及 | 出雲口伝と阿波説ほか1件に斎木雲州への言及がある（grep補助確認。Vault MCP索引は旧名を含むため今回は使っていない） |

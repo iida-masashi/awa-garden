@@ -17,7 +17,7 @@ external_service: null
 paid_service_used: false
 ---
 
-> 取得情報: 原典は佐毘売山神社公式サイト（sahimeyama-jinja.jp）の「神話」ページ。現行サイトは2026-12-30にconvMDで取得を試みたがサーバー切断で未取得のため、Wayback Machine保存分（2016-08-07保存、https://web.archive.org/web/20160807140511/http://sahimeyama-jinja.jp/sinwa.html ）をconvMDで保存した。取得日2026-12-30。エビデンス水準: 公式サイト本文のアーカイブ保存分（現行公式情報ではない）。
+> 取得情報: 原典は佐毘売山神社公式サイト（sahimeyama-jinja.jp）の「神話」ページ。現行サイトは2026-12-30に保存ツールで取得を試みたがサーバー切断で未取得のため、Wayback Machine保存分（2016-08-07保存、https://web.archive.org/web/20160807140511/http://sahimeyama-jinja.jp/sinwa.html ）を保存ツールで保存した。取得日2026-12-30。エビデンス水準: 公式サイト本文のアーカイブ保存分（現行公式情報ではない）。
 
 島根県益田市乙子町に鎮座します佐毘𧶠山神社の神話です。
 

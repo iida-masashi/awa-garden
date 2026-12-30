@@ -1,7 +1,7 @@
 ---
 title: 上総国
 description: "上総国の式内社・関連社の専門ノートを収録するフォルダです。"
-folderTable: true
+フォルダ一覧表示
 ---
 
 # 上総国

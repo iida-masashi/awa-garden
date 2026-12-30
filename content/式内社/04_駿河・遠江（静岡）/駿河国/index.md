@@ -1,7 +1,7 @@
 ---
 title: 駿河国
 description: "駿河国の式内社・関連社の専門ノートを収録するフォルダです。"
-folderTable: true
+フォルダ一覧表示
 ---
 
 # 駿河国

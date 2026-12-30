@@ -1,7 +1,7 @@
 ---
 title: 遠江国
 description: "遠江国の式内社・関連社の専門ノートを収録するフォルダです。"
-folderTable: true
+フォルダ一覧表示
 ---
 
 # 遠江国

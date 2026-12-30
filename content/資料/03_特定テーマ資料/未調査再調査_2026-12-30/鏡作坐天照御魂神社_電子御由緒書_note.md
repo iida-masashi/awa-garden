@@ -26,7 +26,7 @@ note_key: "n7673fae05db5"
 note_urlname: "kagamitsukuri"
 ---
 
-> 取得情報: 原典URL https://note.com/kagamitsukuri/n/n7673fae05db5 （鏡作坐天照御魂神社名義のnote「電子御由緒書」）。取得日2026-12-30、取得経路convMD。エビデンス水準: 神社名義の公開由緒書本文。公式サイトそのものかどうかは未確認。
+> 取得情報: 原典URL https://note.com/kagamitsukuri/n/n7673fae05db5 （鏡作坐天照御魂神社名義のnote「電子御由緒書」）。取得日2026-12-30、取得経路保存ツール。エビデンス水準: 神社名義の公開由緒書本文。公式サイトそのものかどうかは未確認。
 
 
 鏡作坐天照御魂神社　電子御由緒書

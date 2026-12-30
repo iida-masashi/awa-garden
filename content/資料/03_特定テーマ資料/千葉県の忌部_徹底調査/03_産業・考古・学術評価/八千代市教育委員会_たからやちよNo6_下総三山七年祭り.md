@@ -1,6 +1,6 @@
 ---
 取得日: 2026-12-30
-取得経路: convMD
+取得経路: 保存ツール
 title: "17617.pdf"
 source: "https://www.city.yachiyo.lg.jp/uploaded/attachment/17617.pdf"
 created_at: "2026-12-29T17:33:31Z"

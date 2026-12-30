@@ -1,7 +1,7 @@
 ---
 title: 備前国
 description: "備前国の式内社・関連社の専門ノートを収録するフォルダです。"
-folderTable: true
+フォルダ一覧表示
 ---
 
 # 備前国

@@ -8,7 +8,7 @@ tags:
 published_at: "2016-09-01"
 ---
 
-> エビデンス水準：公式ページ本文（英語版）。原典URL：https://inari.jp/en/saijin/。取得日：2026-12-29。取得経路：convMD。
+> エビデンス水準：公式ページ本文（英語版）。原典URL：https://inari.jp/en/saijin/。取得日：2026-12-29。取得経路：保存ツール。
 
 These five pillars of Fushimi Inari Taisha are named for the great virtues of Inari Okami that they embody.
 

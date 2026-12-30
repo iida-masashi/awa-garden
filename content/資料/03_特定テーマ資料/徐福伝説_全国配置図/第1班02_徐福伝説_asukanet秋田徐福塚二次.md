@@ -284,4 +284,4 @@ paid_service_used: false
 | [伝説の扉](http://www.densetsu-tobira.com) |  |
 
 ---
-取得記録: 2026-12-29、convMDで取得（原典URLはfrontmatterのsource）。画像バイナリは保存せず、ローカル画像埋め込み行は除去した。
+取得記録: 2026-12-29、保存ツールで取得（原典URLは冒頭記録の原典URL）。画像バイナリは保存せず、ローカル画像埋め込み行は除去した。

@@ -1,7 +1,7 @@
 ---
 title: 佐渡国
 description: "佐渡国の式内社・関連社の専門ノートを収録するフォルダです。"
-folderTable: true
+フォルダ一覧表示
 ---
 
 # 佐渡国

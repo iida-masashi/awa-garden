@@ -16,7 +16,7 @@ external_service: null
 paid_service_used: false
 ---
 
-> 取得情報: 原典URL https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B7%E3%82%B3%E3%83%AA%E3%83%89%E3%83%A1 。取得日2026-12-30、取得経路convMD。エビデンス水準: 二次資料（百科事典）本文。
+> 取得情報: 原典URL https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B7%E3%82%B3%E3%83%AA%E3%83%89%E3%83%A1 。取得日2026-12-30、取得経路保存ツール。エビデンス水準: 二次資料（百科事典）本文。
 
 | 伊斯許理度売命 | |
 | --- | --- |

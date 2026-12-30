@@ -6,19 +6,19 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 aliases: ["資料/海東諸国紀/TEIViewer：海東諸国紀 - 前近代日本–アジア関係資料デジタルアーカイブ"]
 ---
 
 <!-- awa-provenance-2026-12-29-p2 -->
 > [!note] 来歴（2026-12-29精査・P2補完）
 > - 原典URL: https://asia-da.lit.kyushu-u.ac.jp/viewer/300
-> - 取得日: 未確認（frontmatter created_at=2026-12-20T07:47:16Z はファイル記録日であり、取得日と同一かは未確認）
-> - 取得経路: Parallel経由（本文に明記。原典そのものではない）
+> - 取得日: 未確認（冒頭記録の作成日時=2026-12-20T07:47:16Z はファイル記録日であり、取得日と同一かは未確認）
+> - 取得経路: Web取得サービス経由（本文に明記。原典そのものではない）
 > - エビデンス水準: 未確認（ファイル内にエビデンス水準の明記なし）
-> - 既存の冒頭注記・frontmatterと併せて読むこと。未確認項目は推測で補っていない。
+> - 既存の冒頭注記・冒頭記録と併せて読むこと。未確認項目は推測で補っていない。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://asia-da.lit.kyushu-u.ac.jp/viewer/300
+> Web取得サービス経由（原典ではない）。原典URL: https://asia-da.lit.kyushu-u.ac.jp/viewer/300
 
 ##### 海東諸国紀
 

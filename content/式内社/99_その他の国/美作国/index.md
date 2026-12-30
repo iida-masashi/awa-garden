@@ -1,7 +1,7 @@
 ---
 title: 美作国
 description: "美作国の式内社・関連社の専門ノートを収録するフォルダです。"
-folderTable: true
+フォルダ一覧表示
 ---
 
 # 美作国
