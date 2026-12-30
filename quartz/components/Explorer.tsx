@@ -56,6 +56,9 @@ export type FolderState = {
 }
 
 let numExplorers = 0
+export function resetExplorerIds() {
+  numExplorers = 0
+}
 export default ((userOpts?: Partial<Options>) => {
   const opts: Options = { ...defaultOptions, ...userOpts }
   const { OverflowList, overflowListAfterDOMLoaded } = OverflowListFactory()

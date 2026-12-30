@@ -10,6 +10,8 @@ import { Root, Element, ElementContent } from "hast"
 import { GlobalConfiguration } from "../cfg"
 import { i18n } from "../i18n"
 import { styleText } from "util"
+import { resetExplorerIds } from "./Explorer"
+import { resetTocIds } from "./TableOfContents"
 
 interface RenderComponents {
   head: QuartzComponent
@@ -219,6 +221,8 @@ export function renderPage(
   components: RenderComponents,
   pageResources: StaticResources,
 ): string {
+  resetExplorerIds()
+  resetTocIds()
   // make a deep copy of the tree so we don't remove the transclusion references
   // for the file cached in contentMap in build.ts
   const root = clone(componentData.tree) as Root

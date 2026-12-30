@@ -26,6 +26,7 @@ const defaultOptions = (cfg: GlobalConfiguration): Options => ({
 })
 
 export default ((userOpts?: Partial<Options>) => {
+  const cache = new WeakMap<object, { pages: QuartzPluginData[]; remaining: number }>()
   const RecentNotes: QuartzComponent = ({
     allFiles,
     fileData,
@@ -33,13 +34,24 @@ export default ((userOpts?: Partial<Options>) => {
     cfg,
   }: QuartzComponentProps) => {
     const opts = { ...defaultOptions(cfg), ...userOpts }
-    const pages = allFiles.filter(opts.filter).sort(opts.sort)
-    const remaining = Math.max(0, pages.length - opts.limit)
+    // ページ毎の全件filter+sort（O(N^2 log N)）を避ける。
+    // allFiles配列の同一性で無効化する（emitter毎に新しい配列になる）。
+    let entry = cache.get(allFiles)
+    if (!entry) {
+      const sorted = allFiles.filter(opts.filter).sort(opts.sort)
+      entry = {
+        pages: sorted.slice(0, opts.limit),
+        remaining: Math.max(0, sorted.length - opts.limit),
+      }
+      cache.set(allFiles, entry)
+    }
+    const pages = entry.pages
+    const remaining = entry.remaining
     return (
       <div class={classNames(displayClass, "recent-notes")}>
         <h3>{opts.title ?? i18n(cfg.locale).components.recentNotes.title}</h3>
         <ul class="recent-ul">
-          {pages.slice(0, opts.limit).map((page) => {
+          {pages.map((page) => {
             const title = page.frontmatter?.title ?? i18n(cfg.locale).propertyDefaults.title
             const tags = page.frontmatter?.tags ?? []
 

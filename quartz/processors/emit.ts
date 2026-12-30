@@ -17,12 +17,15 @@ export async function emitContent(ctx: BuildCtx, content: ProcessedContent[]) {
   const staticResources = getStaticResourcesFromPlugins(ctx)
   await Promise.all(
     cfg.plugins.emitters.map(async (emitter) => {
+      const emitterPerf = new PerfTimer()
+      let emitterFiles = 0
       try {
         const emitted = await emitter.emit(ctx, content, staticResources)
         if (Symbol.asyncIterator in emitted) {
           // Async generator case
           for await (const file of emitted) {
             emittedFiles++
+            emitterFiles++
             if (ctx.argv.verbose) {
               console.log(`[emit:${emitter.name}] ${file}`)
             } else {
@@ -32,6 +35,7 @@ export async function emitContent(ctx: BuildCtx, content: ProcessedContent[]) {
         } else {
           // Array case
           emittedFiles += emitted.length
+          emitterFiles += emitted.length
           for (const file of emitted) {
             if (ctx.argv.verbose) {
               console.log(`[emit:${emitter.name}] ${file}`)
@@ -43,6 +47,7 @@ export async function emitContent(ctx: BuildCtx, content: ProcessedContent[]) {
       } catch (err) {
         trace(`Failed to emit from plugin \`${emitter.name}\``, err as Error)
       }
+      console.log(`[emit] ${emitter.name}: ${emitterFiles} files in ${emitterPerf.timeSince()}`)
     }),
   )
 
