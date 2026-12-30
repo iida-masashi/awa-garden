@@ -18,6 +18,9 @@ const defaultOptions: Options = {
 }
 
 let numTocs = 0
+export function resetTocIds() {
+  numTocs = 0
+}
 export default ((opts?: Partial<Options>) => {
   const layout = opts?.layout ?? defaultOptions.layout
   const { OverflowList, overflowListAfterDOMLoaded } = OverflowListFactory()
