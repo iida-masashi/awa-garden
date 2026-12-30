@@ -1,7 +1,7 @@
 ---
 title: 武蔵国
 description: "武蔵国の式内社・関連社の専門ノートを収録するフォルダです。"
-フォルダ一覧表示
+folderTable: true
 ---
 
 # 武蔵国

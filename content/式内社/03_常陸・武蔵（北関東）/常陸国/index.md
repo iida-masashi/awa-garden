@@ -1,7 +1,7 @@
 ---
 title: 常陸国
 description: "常陸国の式内社・関連社の専門ノートを収録するフォルダです。"
-フォルダ一覧表示
+folderTable: true
 ---
 
 # 常陸国

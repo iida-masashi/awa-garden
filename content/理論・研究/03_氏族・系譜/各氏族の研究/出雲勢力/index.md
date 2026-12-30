@@ -1,7 +1,7 @@
 ---
 title: 出雲勢力
 description: "出雲勢力と阿波の関係をめぐるノートを収録するフォルダです。"
-フォルダ一覧表示
+folderTable: true
 ---
 
 # 出雲勢力

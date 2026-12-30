@@ -1,7 +1,7 @@
 ---
 title: 安芸国
 description: "安芸国の式内社・関連社の専門ノートを収録するフォルダです。"
-フォルダ一覧表示
+folderTable: true
 ---
 
 # 安芸国

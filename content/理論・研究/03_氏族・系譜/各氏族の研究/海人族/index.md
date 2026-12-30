@@ -1,7 +1,7 @@
 ---
 title: 海人族
 description: "海人族に関するノートを収録するフォルダです。"
-フォルダ一覧表示
+folderTable: true
 ---
 
 # 海人族
