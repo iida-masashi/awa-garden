@@ -65,7 +65,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/式社
 
 #### 画像
 
-!images/sikisyaryaku/p0001.jpg
+![[images/sikisyaryaku/p0001.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -88,7 +88,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/式社
 
 #### 画像
 
-!images/sikisyaryaku/p0002.jpg
+![[images/sikisyaryaku/p0002.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -126,7 +126,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/式社
 
 #### 画像
 
-!images/sikisyaryaku/p0003.jpg
+![[images/sikisyaryaku/p0003.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -172,7 +172,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/式社
 
 #### 画像
 
-!images/sikisyaryaku/p0004.jpg
+![[images/sikisyaryaku/p0004.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -224,7 +224,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/式社
 
 #### 画像
 
-!images/sikisyaryaku/p0005.jpg
+![[images/sikisyaryaku/p0005.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -272,7 +272,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/式社
 
 #### 画像
 
-!images/sikisyaryaku/p0006.jpg
+![[images/sikisyaryaku/p0006.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -319,7 +319,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/式社
 
 #### 画像
 
-!images/sikisyaryaku/p0007.jpg
+![[images/sikisyaryaku/p0007.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -366,7 +366,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/式社
 
 #### 画像
 
-!images/sikisyaryaku/p0008.jpg
+![[images/sikisyaryaku/p0008.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -410,7 +410,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0009.jpg
+![[images/sikisyaryaku/p0009.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -462,7 +462,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0010.jpg
+![[images/sikisyaryaku/p0010.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -525,7 +525,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0011.jpg
+![[images/sikisyaryaku/p0011.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -572,7 +572,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0012.jpg
+![[images/sikisyaryaku/p0012.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -616,7 +616,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0013.jpg
+![[images/sikisyaryaku/p0013.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -669,7 +669,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0014.jpg
+![[images/sikisyaryaku/p0014.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -714,7 +714,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0015.jpg
+![[images/sikisyaryaku/p0015.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -764,7 +764,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0016.jpg
+![[images/sikisyaryaku/p0016.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -810,7 +810,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0017.jpg
+![[images/sikisyaryaku/p0017.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -860,7 +860,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0018.jpg
+![[images/sikisyaryaku/p0018.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -909,7 +909,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0019.jpg
+![[images/sikisyaryaku/p0019.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -959,7 +959,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0020.jpg
+![[images/sikisyaryaku/p0020.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1005,7 +1005,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0021.jpg
+![[images/sikisyaryaku/p0021.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1050,7 +1050,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0022.jpg
+![[images/sikisyaryaku/p0022.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1102,7 +1102,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0023.jpg
+![[images/sikisyaryaku/p0023.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1154,7 +1154,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0024.jpg
+![[images/sikisyaryaku/p0024.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1195,7 +1195,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0025.jpg
+![[images/sikisyaryaku/p0025.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1246,7 +1246,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0026.jpg
+![[images/sikisyaryaku/p0026.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1289,7 +1289,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0027.jpg
+![[images/sikisyaryaku/p0027.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1311,7 +1311,7 @@ p.7と同一見開きの重複である。内容は伊射那美神社の続き�
 
 #### 画像
 
-!images/sikisyaryaku/p0028.jpg
+![[images/sikisyaryaku/p0028.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 

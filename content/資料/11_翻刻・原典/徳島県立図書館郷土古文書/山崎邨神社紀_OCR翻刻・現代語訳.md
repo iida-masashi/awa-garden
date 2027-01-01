@@ -36,7 +36,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0001.jpg
+![[images/yamasakimura/p0001.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -57,7 +57,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0002.jpg
+![[images/yamasakimura/p0002.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -88,7 +88,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0003.jpg
+![[images/yamasakimura/p0003.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -127,7 +127,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0004.jpg
+![[images/yamasakimura/p0004.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -161,7 +161,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0005.jpg
+![[images/yamasakimura/p0005.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -197,7 +197,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0006.jpg
+![[images/yamasakimura/p0006.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -233,7 +233,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0007.jpg
+![[images/yamasakimura/p0007.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -271,7 +271,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0008.jpg
+![[images/yamasakimura/p0008.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -305,7 +305,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0009.jpg
+![[images/yamasakimura/p0009.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -342,7 +342,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0010.jpg
+![[images/yamasakimura/p0010.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -378,7 +378,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0011.jpg
+![[images/yamasakimura/p0011.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -410,7 +410,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0012.jpg
+![[images/yamasakimura/p0012.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -447,7 +447,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0013.jpg
+![[images/yamasakimura/p0013.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -484,7 +484,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0014.jpg
+![[images/yamasakimura/p0014.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -517,7 +517,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0015.jpg
+![[images/yamasakimura/p0015.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -553,7 +553,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0016.jpg
+![[images/yamasakimura/p0016.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -590,7 +590,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0017.jpg
+![[images/yamasakimura/p0017.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -627,7 +627,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0018.jpg
+![[images/yamasakimura/p0018.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -665,7 +665,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0019.jpg
+![[images/yamasakimura/p0019.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -701,7 +701,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0020.jpg
+![[images/yamasakimura/p0020.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -739,7 +739,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0021.jpg
+![[images/yamasakimura/p0021.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -790,7 +790,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0022.jpg
+![[images/yamasakimura/p0022.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -820,7 +820,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0023.jpg
+![[images/yamasakimura/p0023.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -859,7 +859,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0024.jpg
+![[images/yamasakimura/p0024.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -893,7 +893,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0025.jpg
+![[images/yamasakimura/p0025.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -924,7 +924,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0026.jpg
+![[images/yamasakimura/p0026.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -952,7 +952,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0027.jpg
+![[images/yamasakimura/p0027.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -976,7 +976,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0028.jpg
+![[images/yamasakimura/p0028.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -999,7 +999,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/山崎
 
 #### 画像
 
-!images/yamasakimura/p0029.jpg
+![[images/yamasakimura/p0029.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 

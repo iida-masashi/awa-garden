@@ -40,7 +40,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0001.jpg
+![[images/ooawasikou/p0001.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -65,7 +65,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0002.jpg
+![[images/ooawasikou/p0002.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -91,7 +91,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0003.jpg
+![[images/ooawasikou/p0003.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -122,7 +122,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0004.jpg
+![[images/ooawasikou/p0004.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -164,7 +164,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0005.jpg
+![[images/ooawasikou/p0005.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -204,7 +204,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0006.jpg
+![[images/ooawasikou/p0006.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -245,7 +245,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0007.jpg
+![[images/ooawasikou/p0007.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -288,7 +288,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0008.jpg
+![[images/ooawasikou/p0008.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -337,7 +337,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0009.jpg
+![[images/ooawasikou/p0009.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -378,7 +378,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0010.jpg
+![[images/ooawasikou/p0010.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -420,7 +420,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0011.jpg
+![[images/ooawasikou/p0011.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -462,7 +462,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0012.jpg
+![[images/ooawasikou/p0012.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -505,7 +505,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0013.jpg
+![[images/ooawasikou/p0013.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -546,7 +546,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0014.jpg
+![[images/ooawasikou/p0014.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -589,7 +589,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0015.jpg
+![[images/ooawasikou/p0015.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -631,7 +631,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0016.jpg
+![[images/ooawasikou/p0016.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -677,7 +677,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0017.jpg
+![[images/ooawasikou/p0017.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -716,7 +716,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0018.jpg
+![[images/ooawasikou/p0018.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -756,7 +756,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0019.jpg
+![[images/ooawasikou/p0019.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -795,7 +795,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0020.jpg
+![[images/ooawasikou/p0020.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -837,7 +837,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0021.jpg
+![[images/ooawasikou/p0021.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -879,7 +879,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0022.jpg
+![[images/ooawasikou/p0022.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -920,7 +920,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0023.jpg
+![[images/ooawasikou/p0023.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -962,7 +962,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0024.jpg
+![[images/ooawasikou/p0024.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1009,7 +1009,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0025.jpg
+![[images/ooawasikou/p0025.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1051,7 +1051,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0026.jpg
+![[images/ooawasikou/p0026.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1095,7 +1095,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0027.jpg
+![[images/ooawasikou/p0027.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1145,7 +1145,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0028.jpg
+![[images/ooawasikou/p0028.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1212,7 +1212,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0029.jpg
+![[images/ooawasikou/p0029.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1263,7 +1263,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0030.jpg
+![[images/ooawasikou/p0030.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1324,7 +1324,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0031.jpg
+![[images/ooawasikou/p0031.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1384,7 +1384,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0032.jpg
+![[images/ooawasikou/p0032.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1437,7 +1437,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0033.jpg
+![[images/ooawasikou/p0033.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1499,7 +1499,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0034.jpg
+![[images/ooawasikou/p0034.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1556,7 +1556,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0035.jpg
+![[images/ooawasikou/p0035.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1596,7 +1596,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0036.jpg
+![[images/ooawasikou/p0036.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1635,7 +1635,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0037.jpg
+![[images/ooawasikou/p0037.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1675,7 +1675,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0038.jpg
+![[images/ooawasikou/p0038.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1714,7 +1714,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0039.jpg
+![[images/ooawasikou/p0039.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1754,7 +1754,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0040.jpg
+![[images/ooawasikou/p0040.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1795,7 +1795,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0041.jpg
+![[images/ooawasikou/p0041.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1834,7 +1834,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0042.jpg
+![[images/ooawasikou/p0042.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1878,7 +1878,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0043.jpg
+![[images/ooawasikou/p0043.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1921,7 +1921,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0044.jpg
+![[images/ooawasikou/p0044.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -1963,7 +1963,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0045.jpg
+![[images/ooawasikou/p0045.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2010,7 +2010,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0046.jpg
+![[images/ooawasikou/p0046.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2052,7 +2052,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0047.jpg
+![[images/ooawasikou/p0047.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2098,7 +2098,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0048.jpg
+![[images/ooawasikou/p0048.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2146,7 +2146,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0049.jpg
+![[images/ooawasikou/p0049.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2203,7 +2203,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0050.jpg
+![[images/ooawasikou/p0050.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2245,7 +2245,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0051.jpg
+![[images/ooawasikou/p0051.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2288,7 +2288,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0052.jpg
+![[images/ooawasikou/p0052.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2335,7 +2335,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0053.jpg
+![[images/ooawasikou/p0053.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2380,7 +2380,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0054.jpg
+![[images/ooawasikou/p0054.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2424,7 +2424,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0055.jpg
+![[images/ooawasikou/p0055.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2465,7 +2465,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0056.jpg
+![[images/ooawasikou/p0056.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2511,7 +2511,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0057.jpg
+![[images/ooawasikou/p0057.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2573,7 +2573,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0058.jpg
+![[images/ooawasikou/p0058.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2622,7 +2622,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0059.jpg
+![[images/ooawasikou/p0059.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2662,7 +2662,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0060.jpg
+![[images/ooawasikou/p0060.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2717,7 +2717,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0061.jpg
+![[images/ooawasikou/p0061.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2770,7 +2770,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0062.jpg
+![[images/ooawasikou/p0062.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2815,7 +2815,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0063.jpg
+![[images/ooawasikou/p0063.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2857,7 +2857,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0064.jpg
+![[images/ooawasikou/p0064.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2912,7 +2912,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0065.jpg
+![[images/ooawasikou/p0065.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2952,7 +2952,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0066.jpg
+![[images/ooawasikou/p0066.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -2978,7 +2978,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0067.jpg
+![[images/ooawasikou/p0067.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -3001,7 +3001,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/大粟
 
 #### 画像
 
-!images/ooawasikou/p0068.jpg
+![[images/ooawasikou/p0068.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
