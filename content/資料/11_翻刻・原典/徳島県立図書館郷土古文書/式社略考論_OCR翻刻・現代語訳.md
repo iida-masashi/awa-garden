@@ -10,6 +10,9 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/式社
 
 # 式社略考論 OCR翻刻・現代語訳
 
+> [!note] ページ画像を見て翻刻し直した版がある
+> [[式社略考論_翻刻・現代語訳_001-008コマ]]、[[式社略考論_翻刻・現代語訳_009-014コマ]]、[[式社略考論_翻刻・現代語訳_015-020コマ]]、[[式社略考論_翻刻・現代語訳_021-028コマ]]（2027-01-01）。本ノートは旧OCR版。
+
 > 原典URL: https://library.bunmori.tokushima.jp/digital/monjyo/monpdf/web/sikisyaryaku.pdf （御尊号略縁起のURL形式からの類推であり、URLの実在は未確認。ファイル名 sikisyaryaku.pdf は選定一覧に記載がある）
 > 一覧ページ: https://library.bunmori.tokushima.jp/digital/monjyo/kmonjyo.html
 > 取得日: 2026-12-29（PDF取得日）／OCR実施日: 2026-12-29（p.1〜p.6は先行実施分を引き継ぎ、p.7〜p.28を2026-12-29に実施。日本時間）
