@@ -10,6 +10,9 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/洞明
 
 # 洞明神 OCR翻刻・現代語訳
 
+> [!note] ページ画像を見て翻刻し直した版がある
+> [[洞明神_翻刻・現代語訳_001-009コマ]]（2027-01-01）。本ノートは旧OCR版。
+
 > 原典URL: https://library.bunmori.tokushima.jp/digital/monjyo/monpdf/web/doumyouzin.pdf
 > 一覧ページ: https://library.bunmori.tokushima.jp/digital/monjyo/kmonjyo.html
 > 取得日: 2026-12-29／取得経路: PDFを直接取得し、honkoku-ocr-py 0.4.0（モデルv19、CC BY 4.0）でローカル翻刻。Gemini APIは使用していない。

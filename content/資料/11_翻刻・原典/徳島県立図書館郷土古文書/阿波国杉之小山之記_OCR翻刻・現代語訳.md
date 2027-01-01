@@ -43,7 +43,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0001.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0001.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -68,7 +68,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0002.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0002.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -105,7 +105,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0003.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0003.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -142,7 +142,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0004.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0004.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -184,7 +184,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0005.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0005.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -229,7 +229,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0006.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0006.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -267,7 +267,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0007.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0007.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -303,7 +303,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0008.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0008.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -339,7 +339,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0009.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0009.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -376,7 +376,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0010.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0010.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -415,7 +415,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0011.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0011.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -452,7 +452,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0012.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0012.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -491,7 +491,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0013.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0013.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -530,7 +530,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0014.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0014.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -571,7 +571,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0015.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0015.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -611,7 +611,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0016.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0016.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -649,7 +649,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0017.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0017.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -687,7 +687,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0018.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0018.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -734,7 +734,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0019.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0019.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -779,7 +779,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0020.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0020.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -819,7 +819,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0021.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0021.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -859,7 +859,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0022.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0022.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
@@ -897,7 +897,7 @@ aliases: ["資料/03_翻刻・原典/徳島県立図書館郷土古文書/阿波
 
 #### 画像
 
-![[images/awakokusugino/p0023.jpg]]
+![[資料/11_翻刻・原典/徳島県立図書館郷土古文書/images/awakokusugino/p0023.jpg]]
 
 #### OCR翻刻（原文のまま、未校閲）
 
